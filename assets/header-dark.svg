@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-label="Zain Kashif — First-year CS @ University of Nottingham">
+  <defs>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7DD3FC"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+    <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1F6FEB" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#1F6FEB" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.4" cy="1.4" r="1.4" fill="#1B2430"/>
+    </pattern>
+    <clipPath id="typeClip">
+      <rect x="212" y="0" width="0" height="220">
+        <animate attributeName="width" from="0" to="140" dur="1.1s"
+                 begin="0.25s" fill="freeze" calcMode="discrete"
+                 values="0.0;8.4;16.8;25.2;33.6;42.0;50.4;58.8;67.2;75.6;84.0;92.4;100.8;109.2;117.6;126.0;134.4"/>
+      </rect>
+    </clipPath>
+    <clipPath id="frame"><rect x="0" y="0" width="1000" height="220" rx="14"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="220" fill="#0B0F14"/>
+    <rect width="1000" height="220" fill="url(#dots)" opacity="0.55"/>
+    <ellipse cx="820" cy="40" rx="420" ry="220" fill="url(#glow)"/>
+    <ellipse cx="60" cy="210" rx="320" ry="170" fill="url(#glow)" opacity="0.5"/>
+
+    <!-- terminal prompt -->
+    <g font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,Liberation Mono,monospace" font-size="14">
+      <text x="56" y="56" fill="#7DD3FC">zain@nottingham</text>
+      <text x="182" y="56" fill="#6E7681">:~$</text>
+      <g clip-path="url(#typeClip)">
+        <text x="212" y="56" fill="#8B949E">cat about-me.txt</text>
+      </g>
+      <rect x="346" y="45" width="8" height="15" fill="#A78BFA">
+        <animate attributeName="opacity" values="1;1;0;0" dur="1s" repeatCount="indefinite" begin="1.4s"/>
+        <animate attributeName="opacity" values="0;1" dur="0.01s" begin="0s" fill="freeze"/>
+      </rect>
+    </g>
+
+    <!-- name -->
+    <g opacity="0">
+      <text x="56" y="124" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="56" font-weight="700"
+            letter-spacing="-1.5" fill="url(#nameGrad)">Zain Kashif</text>
+      <animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="1.15s" fill="freeze"/>
+    </g>
+
+    <!-- subtitle -->
+    <g opacity="0">
+      <text x="58" y="152" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,Liberation Mono,monospace" font-size="14.5" fill="#8B949E">First-year CS @ University of Nottingham</text>
+      <animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="1.35s" fill="freeze"/>
+    </g>
+
+    <g opacity="0"><g><rect x="56" y="176" width="141" height="26" rx="13" fill="#111820" stroke="#232D3A" stroke-width="1"/><text x="126" y="193" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,Liberation Mono,monospace" font-size="12" fill="#AEB9C4" text-anchor="middle">C++ &amp; algorithms</text></g><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="1.50s" fill="freeze"/></g><g opacity="0"><g><rect x="207" y="176" width="76" height="26" rx="13" fill="#111820" stroke="#232D3A" stroke-width="1"/><text x="245" y="193" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,Liberation Mono,monospace" font-size="12" fill="#AEB9C4" text-anchor="middle">AI / ML</text></g><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="1.68s" fill="freeze"/></g><g opacity="0"><g><rect x="293" y="176" width="148" height="26" rx="13" fill="#111820" stroke="#232D3A" stroke-width="1"/><text x="367" y="193" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,Liberation Mono,monospace" font-size="12" fill="#AEB9C4" text-anchor="middle">hackathon gremlin</text></g><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="1.86s" fill="freeze"/></g>
+
+    <!-- rating curve -->
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="1.6s" fill="freeze"/>
+      <line x1="648" y1="158" x2="948" y2="158" stroke="#232D3A" stroke-width="1"/>
+      <polygon points="648,158 648,148 674,140 700,145 726,126 752,132 778,114 804,120 830,100 856,106 882,86 908,90 934,70 934,158" fill="url(#areaGrad)"/>
+      <polyline points="648,148 674,140 700,145 726,126 752,132 778,114 804,120 830,100 856,106 882,86 908,90 934,70" fill="none" stroke="#58A6FF" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round"
+                stroke-dasharray="620" stroke-dashoffset="620">
+        <animate attributeName="stroke-dashoffset" from="620" to="0" dur="1.6s"
+                 begin="1.7s" fill="freeze" calcMode="spline"
+                 keySplines="0.22 0.61 0.36 1" keyTimes="0;1"/>
+      </polyline>
+      <g opacity="0">
+        <circle cx="934" cy="70" r="7" fill="#58A6FF" opacity="0.25">
+          <animate attributeName="r" values="7;13;7" dur="2.4s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.25;0;0.25" dur="2.4s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="934" cy="70" r="3.6" fill="#0B0F14" stroke="#58A6FF" stroke-width="2.2"/>
+        <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="3.2s" fill="freeze"/>
+      </g>
+      <text x="948" y="176" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,Liberation Mono,monospace" font-size="11.5"
+            fill="#6E7681" text-anchor="end">road to 1800 &#8594;</text>
+    </g>
+
+    <rect x="0" y="217" width="1000" height="3" fill="url(#nameGrad)" opacity="0.85"/>
+  </g>
+</svg>
