@@ -36,6 +36,8 @@ Three.js over a ground built in Blender.
 
 ### Knowledge Empire
 
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/em-dark.png"><img src="assets/em-light.png" width="22" height="22" alt="Award emblem"></picture> <strong>Track winner, HackSheffield 11</strong></p>
+
 Students clear hexes on a fog-of-war map of one module's syllabus by answering questions with the
 Wi-Fi off. Gemini proposes the questions. Code throws out any whose source quote is missing from the
 lecture PDF, and any that a second model, answering blind, gets different from the key. A named
@@ -51,6 +53,8 @@ and the MLH ElevenLabs track. Unity 6 client and a Next.js 16 lecturer tool, sha
 <a href="https://github.com/zainkashifcs/snowday"><img src="assets/p-snow.png" alt="Snow Day on the host screen: a snowboarder carving a trail down a pseudo-3D ski slope between pine trees, with a Y2K heads-up display showing a countdown at 53 seconds and a full rider health bar, and a Windows-style sidebar holding the join QR code." width="100%"></a>
 
 ### Snow Day
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/em-dark.png"><img src="assets/em-light.png" width="22" height="22" alt="Award emblem"></picture> <strong>Third place, HackNotts 26</strong></p>
 
 One person stands on a real balance board and leans to dodge down a ski slope on the big screen.
 Everyone else scans a QR code and flicks their phone to throw snowballs at them. The board is an ESP32
@@ -68,6 +72,8 @@ game rules, which are pure functions with no screen or network code.
 <a href="https://github.com/zainkashifcs/Capital-For-EveryOne"><img src="assets/p-cfe.png" alt="Capital For EveryOne on desktop: a credit card dashboard showing a current balance of 1,069.89 pounds, a bill due Friday 13 November, a duplicate-charge notice, a month-to-date spending summary and a daily spending chart, with the Dial assistant in the sidebar." width="100%"></a>
 
 ### Capital For EveryOne
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/em-dark.png"><img src="assets/em-light.png" width="22" height="22" alt="Award emblem"></picture> <strong>Runner-up, Capital One &quot;Make Credit Accessible&quot; challenge</strong></p>
 
 A credit card app with one account and two views. Simple shows the few things that matter in plain
 words. Detailed shows transactions, categories, statements and payments. Dial, the assistant in the
