@@ -1,77 +1,147 @@
-<img src="assets/hero.webp" width="100%" alt="Two wandering swordsmen rest on a rocky outcrop above a misty lake, drawn in monochrome ink. Cloud and mist drift across the water.">
+<img src="assets/hero.webp" alt="Ink-wash landscape in motion: two figures on a rocky headland above a wide estuary, mist drifting across the far hills, with the name Zain Kashif set across the lower left." width="100%">
+
+First-year Computer Science at the University of Nottingham. I build simulation engines, games and
+tools, mostly in C++ and TypeScript.
+
+[Portfolio](https://zainkashifcs.github.io/) &nbsp; &nbsp; [LinkedIn](https://www.linkedin.com/in/zain-kashif-uk/)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/np-dark.png">
-  <img src="assets/np-light.png" width="100%" alt="Zain Kashif — computer science at the University of Nottingham. I build simulation engines, and I am teaching myself to be fast at algorithms.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-eng-dark.png">
+  <img src="assets/h-eng-light.png" alt="Independent Engineering" width="100%">
 </picture>
 
-[GitHub](https://github.com/zainkashifcs) &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/zain-kashif-uk/) &nbsp;&nbsp; [Codeforces](https://codeforces.com/profile/amaza1nn) &nbsp;&nbsp; [Portfolio](https://zainkashifcs.github.io)
+<a href="https://github.com/zainkashifcs/fourth-stump"><img src="assets/p-fourth.png" alt="The Fourth Stump browser viewer: Lord's, the WACA and Newlands shown side by side, each with a batter at the crease and an expected-value panel giving runs and dismissal probability for leaving and for playing the delivery." width="100%"></a>
+
+### Fourth Stump
+
+A fast bowler lands the ball just outside off stump, in the fourth-stump corridor. Should the batter
+leave it or play it? The repository treats that as an expected-value decision, runs scored against the
+cost of a wicket, and simulates it with a deterministic, zero-allocation C++20 Monte Carlo engine.
+
+The engine is calibrated on Cricsheet ball-by-ball data for Lord's, the WACA and Newlands, parallelised
+with OpenMP, tested with Catch2, bound to Python through pybind11, and compiled to WebAssembly with
+Emscripten so the browser runs the same code as the command line. The viewer draws each delivery in
+Three.js over a ground built in Blender.
+
+`C++20` `OpenMP` `Catch2` `pybind11` `Emscripten` `WebAssembly` `Three.js` `Python`
+
+[Repository](https://github.com/zainkashifcs/fourth-stump) &nbsp; &nbsp; [Run the engine](https://zainkashifcs.github.io/fourth-stump/viz/)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/ch01-dark.png">
-  <img src="assets/ch01-light.png" width="100%" alt="Chapter I — Engineering. One project.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-hack-dark.png">
+  <img src="assets/h-hack-light.png" alt="Hackathons" width="100%">
 </picture>
 
-<a href="https://github.com/zainkashifcs/fourth-stump">
+<a href="https://github.com/zainkashifcs/knowledge-empire"><img src="assets/p-ke.png" alt="Knowledge Empire running in a browser: a hex map of one module's syllabus on a paper-textured field, the Interfaces hex open at the top and six fogged hexes below it, with a key explaining each hex state." width="100%"></a>
+
+### Knowledge Empire
+
+Students clear hexes on a fog-of-war map of one module's syllabus by answering questions with the
+Wi-Fi off. Gemini proposes the questions. Code throws out any whose source quote is missing from the
+lecture PDF, and any that a second model, answering blind, gets different from the key. A named
+lecturer then approves, edits or rejects every survivor before a student ever sees it.
+
+Built at HackSheffield 11 on 28 and 29 November 2026, for the Reply track, the "Off the Grid" theme
+and the MLH ElevenLabs track. Unity 6 client and a Next.js 16 lecturer tool, sharing one campaign file.
+
+`Unity 6` `C#` `Next.js 16` `TypeScript` `Gemini` `ElevenLabs` `Zod` `Vitest`
+
+[Repository](https://github.com/zainkashifcs/knowledge-empire) &nbsp; &nbsp; [Play the sample map](https://knowledge-empire.vercel.app)
+
+<a href="https://github.com/zainkashifcs/snowday"><img src="assets/p-snow.png" alt="Snow Day on the host screen: a snowboarder carving a trail down a pseudo-3D ski slope between pine trees, with a Y2K heads-up display showing a countdown at 53 seconds and a full rider health bar, and a Windows-style sidebar holding the join QR code." width="100%"></a>
+
+### Snow Day
+
+One person stands on a real balance board and leans to dodge down a ski slope on the big screen.
+Everyone else scans a QR code and flicks their phone to throw snowballs at them. The board is an ESP32
+with an ADXL345 accelerometer that works out tilt from gravity and sends a steering value over USB
+fifty times a second. The phones aim from where they were pointing a quarter of a second before the
+flick, because the flick itself swings the phone and would ruin the aim.
+
+Built at HackNotts 26 with Himank Karam, on the theme of the early 2000s. Sixty-five tests cover the
+game rules, which are pure functions with no screen or network code.
+
+`TypeScript` `Vite` `Node` `Socket.IO` `Web Serial` `Canvas 2D` `Arduino` `Vitest`
+
+[Repository](https://github.com/zainkashifcs/snowday)
+
+<a href="https://github.com/zainkashifcs/Capital-For-EveryOne"><img src="assets/p-cfe.png" alt="Capital For EveryOne on desktop: a credit card dashboard showing a current balance of 1,069.89 pounds, a bill due Friday 13 November, a duplicate-charge notice, a month-to-date spending summary and a daily spending chart, with the Dial assistant in the sidebar." width="100%"></a>
+
+### Capital For EveryOne
+
+A credit card app with one account and two views. Simple shows the few things that matter in plain
+words. Detailed shows transactions, categories, statements and payments. Dial, the assistant in the
+corner, answers questions by text or voice and reshapes the app when you tell it what you need. Every
+figure comes from tested, deterministic code: the model reads requests and words the answers, and
+never does the arithmetic.
+
+Built at WHACK 2026 for Capital One's "Make Credit Accessible" challenge, in a team of four.
+
+`Next.js` `TypeScript` `React` `Tailwind CSS` `Vitest`
+
+[Repository](https://github.com/zainkashifcs/Capital-For-EveryOne) &nbsp; &nbsp; [Open the prototype](https://capital-for-every-one.vercel.app)
+
+<a href="https://github.com/zainkashifcs/five-nights-at-marshall-wace"><img src="assets/p-fnmw.png" alt="Five Nights at Marshall Wace: an alien console glowing against a red fog, three example phrases in a procedurally drawn script with their meanings beneath, and word tiles along the bottom for building the answer." width="100%"></a>
+
+### Five Nights at Marshall Wace
+
+A language-learning horror game. Three alien consoles each speak a real Earth language written in a
+procedurally drawn script. You get two or three example phrases with their meanings, work out the
+grammar yourself, and build the answer from word tiles. Get it right and the glyphs decode into the
+real script in front of you. Get it wrong and the glass cracks and the beast lunges.
+
+A team entry, built at a Marshall Wace hackathon.
+
+[Repository](https://github.com/zainkashifcs/five-nights-at-marshall-wace)
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/c_fourth-dark.png">
-  <img src="assets/c_fourth-light.png" width="100%" alt="Fourth Stump EV — leave it, or play it? A deterministic, zero-allocation C++20 Monte Carlo engine that treats a ball outside off stump as an expected-value decision, calibrated on Cricsheet data for Lord's, the WACA and Newlands. Exposed to Python through pybind11 and compiled to WebAssembly behind a Three.js visualisation.">
-</picture>
-</a>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/ch02-dark.png">
-  <img src="assets/ch02-light.png" width="100%" alt="Chapter II — Hackathons. Four builds, no placements claimed.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-alg-dark.png">
+  <img src="assets/h-alg-light.png" alt="Algorithms" width="100%">
 </picture>
 
-<a href="https://github.com/zainkashifcs/knowledge-empire">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/c_ke-dark.png">
-<img src="assets/c_ke-light.png" width="100%" alt="Knowledge Empire, HackSheffield 11, 2026 — a 4X game where students clear hexes by answering questions with the Wi-Fi off. A lecturer approves every AI-generated question. Unity and Gemini, 91 commits."></picture></a>
+Codeforces practice in C++: graphs, dynamic programming, number theory, computational geometry and
+the usual data structures. One file per problem, written against the clock.
 
-<a href="https://github.com/zainkashifcs/snowday">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/c_snow-dark.png">
-<img src="assets/c_snow-light.png" width="100%" alt="Snow Day, HackNotts 26 — one player rides a real balance board while everyone else scans a QR code and flicks their phone to throw snowballs. TypeScript, Socket.IO and an ESP32 over Web Serial. Team entry."></picture></a>
-
-<a href="https://github.com/zainkashifcs/Capital-For-EveryOne">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/c_cap-dark.png">
-<img src="assets/c_cap-light.png" width="100%" alt="Capital For EveryOne, WHACK 2026 — a credit-card prototype for Capital One's Make Credit Accessible challenge, with a voice assistant whose figures come from tested, deterministic code. Next.js, React and Tailwind. Team of four."></picture></a>
-
-<a href="https://github.com/zainkashifcs/five-nights-at-marshall-wace">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/c_fn-dark.png">
-<img src="assets/c_fn-light.png" width="100%" alt="Five Nights at Marshall Wace — a language-learning horror game in which you crack real sentences hidden in an alien script to restart a stranded ship. Unity 6 URP and C#. Team entry."></picture></a>
+[comp-program-grind](https://github.com/zainkashifcs/comp-program-grind)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/ch03-dark.png">
-  <img src="assets/ch03-light.png" width="100%" alt="Chapter III — Competitive programming, as amaza1nn.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-lab-dark.png">
+  <img src="assets/h-lab-light.png" alt="Laboratory" width="100%">
 </picture>
 
-<a href="https://github.com/zainkashifcs/comp-program-grind">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cp-dark.png">
-<img src="assets/cp-light.png" width="100%" alt="Codeforces rating 385 against a goal of 1800. 38 problems accepted, one rated contest in October 2026, 20 active days, longest streak 10 days from 5 to 14 October. Hardest solved 1300. Figures self-reported from the portfolio site, last refreshed 26 November 2026."></picture></a>
+Two small repositories, and two components of the larger projects above that are worth reading on
+their own.
+
+[**comp-program-grind**](https://github.com/zainkashifcs/comp-program-grind) holds the competitive
+programming work, one C++ file per problem. [**zainkashifcs.github.io**](https://zainkashifcs.github.io/)
+is a static portfolio site, written and deployed by hand.
+
+Inside Fourth Stump, the **Cricsheet scraper and calibrator** are the ingestion and parameter-fitting
+pipeline that turns public ball-by-ball match data into the per-venue numbers the engine samples from.
+Inside Snow Day, the **balance board firmware** detects whether an ADXL345 or an MPU-6050 is plugged
+in, derives tilt from gravity, smooths it, and streams it over USB. A knob on an Arduino Mega stands
+in when the board is not there.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/ch04-dark.png">
-  <img src="assets/ch04-light.png" width="100%" alt="Chapter IV — The laboratory. Smaller things.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-stack-dark.png">
+  <img src="assets/h-stack-light.png" alt="Technical Stack" width="100%">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/lab-dark.png">
-  <img src="assets/lab-light.png" width="100%" alt="Portfolio site — a static site that pulls the Codeforces API and renders a verified log of every problem solved. Knowledge Empire web prototype — the deprecated browser build of the lecturer tool.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.png">
+  <img src="assets/stack-light.png" alt="Technology logos in a row: C++, Python, TypeScript, React, Next.js, Node.js, Tailwind CSS, Unity, Three.js, WebAssembly, Vite and Git." width="100%">
 </picture>
+
+| | |
+| --- | --- |
+| Languages | C++20, Python, TypeScript, JavaScript, C# |
+| Systems | OpenMP, Emscripten and WebAssembly, pybind11, Web Serial, Arduino |
+| Web | Next.js, React, Node, Tailwind CSS, Vite, Socket.IO, Three.js, Canvas 2D |
+| Tools | Unity 6, Blender, Git, GitHub Actions, uv, Catch2, Vitest, pytest, Zod |
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/ch05-dark.png">
-  <img src="assets/ch05-light.png" width="100%" alt="Chapter V — Technical arsenal.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-connect-dark.png">
+  <img src="assets/h-connect-light.png" alt="Connect" width="100%">
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/ars-dark.png">
-  <img src="assets/ars-light.png" width="100%" alt="Systems: C++20, OpenMP, WebAssembly via Emscripten, pybind11, GNU Make. Languages: C++, Python, TypeScript, C#, JavaScript. Interfaces: Next.js, React, Three.js, Tailwind, Vite, Socket.IO. Engines and hardware: Unity, Blender, ESP32 over Web Serial. Correctness: Catch2, pytest, hypothesis, Vitest, Playwright. Delivery: Git, GitHub Actions, GitHub Pages, Vercel.">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/ch06-dark.png">
-  <img src="assets/ch06-light.png" width="100%" alt="Chapter VI — Connect.">
-</picture>
-
-[github.com/zainkashifcs](https://github.com/zainkashifcs) &nbsp;&nbsp; [linkedin.com/in/zain-kashif-uk](https://www.linkedin.com/in/zain-kashif-uk/) &nbsp;&nbsp; [codeforces.com/profile/amaza1nn](https://codeforces.com/profile/amaza1nn) &nbsp;&nbsp; [zainkashifcs.github.io](https://zainkashifcs.github.io)
+[Portfolio](https://zainkashifcs.github.io/) &nbsp; &nbsp; [LinkedIn](https://www.linkedin.com/in/zain-kashif-uk/)
