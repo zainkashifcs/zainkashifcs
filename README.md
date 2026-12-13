@@ -7,7 +7,7 @@ tools, mostly in C++ and TypeScript.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hdr-eng-dark.jpg"><img src="assets/hdr-eng-light.jpg" alt="Independent Engineering" width="100%"></picture>
 
-<a href="https://github.com/zainkashifcs/fourth-stump"><img src="assets/card-fourth.png" alt="The Fourth Stump viewer: Lord's, the WACA and Newlands side by side, each with a batter at the crease and an expected-value panel giving runs and dismissal probability for leaving and for playing the delivery." width="100%"></a>
+<a href="https://zainkashifcs.github.io/fourth-stump/viz/"><img src="assets/fourth-boot.webp" alt="The Fourth Stump viewer starting up: a boot log reports the C++20 Monte Carlo data at 200,000 draws per state, the Markov table, the Blender rigs and the three calibrated venues, then wipes to Lord's, the WACA and Newlands side by side, each with a batter at the crease and an expected-value panel giving runs and dismissal probability for leaving and for playing the delivery." width="100%"></a>
 
 ### Fourth Stump
 
@@ -28,25 +28,31 @@ Three.js over a ground built in Blender.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hdr-hack-dark.jpg"><img src="assets/hdr-hack-light.jpg" alt="Hackathons" width="100%"></picture>
 
-<a href="https://github.com/zainkashifcs/knowledge-empire"><img src="assets/card-ke.png" alt="Knowledge Empire in a browser: a hex map of one module's syllabus on a paper-textured field, the Interfaces hex open at the top and six fogged hexes below it, with a key explaining each hex state." width="100%"></a>
+<a href="https://github.com/zainkashifcs/knowledge-empire"><img src="assets/card-ke.png" alt="Two panels. Left: a Blender render of the Unity client's art kit, showing the camp, village and town hall settlement tiers with a wooden bridge, stone bridge and crop field, each labelled with its model name. Right: the lecturer tool in a browser, showing one module's syllabus as a hex map with the Interfaces hex open and six fogged hexes below it." width="100%"></a>
 
 ### Knowledge Empire
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/em-win-dark.png"><img src="assets/em-win-light.png" width="32" height="32" alt="First place emblem"></picture> <strong>Track winner, HackSheffield 11</strong></p>
 
-Students clear hexes on a fog-of-war map of one module's syllabus by answering questions with the
-Wi-Fi off. Gemini proposes the questions. Code throws out any whose source quote is missing from the
-lecture PDF, and any that a second model, answering blind, gets different from the key. A named
-lecturer then approves, edits or rejects every survivor before a student ever sees it.
+A Unity 6 game in which students clear hexes on a fog-of-war map of one module's syllabus by answering
+questions with the Wi-Fi off. Settlements upgrade from camp to village to town hall as a region is
+surveyed. The world is built from 25 low-poly models made for the project in Blender, each under 400
+triangles with a 32 or 64 pixel texture and modelled for a camera that looks down on them at 38
+degrees.
 
-Built at HackSheffield 11 on 28 and 29 November 2026. A Unity 6 client and a Next.js 16 lecturer tool,
-sharing one campaign file.
+The questions come from a Next.js lecturer tool that runs beside the game. Gemini proposes them. Code
+throws out any whose source quote is missing from the lecture PDF, and any that a second model,
+answering blind, gets different from the key. A named lecturer then approves, edits or rejects every
+survivor before a student ever sees it.
 
-`Unity 6` `C#` `Next.js 16` `TypeScript` `Gemini` `ElevenLabs` `Zod` `Vitest`
+Built at HackSheffield 11 on 28 and 29 November 2026. The game and the lecturer tool share one
+campaign file.
 
-[Repository](https://github.com/zainkashifcs/knowledge-empire) &nbsp; &nbsp; [Play the sample map](https://knowledge-empire.vercel.app)
+`Unity 6` `C#` `Blender` `Next.js 16` `TypeScript` `Gemini` `ElevenLabs` `Zod` `Vitest`
 
-<a href="https://github.com/zainkashifcs/snowday"><img src="assets/card-snow.png" alt="Snow Day on the host screen: a snowboarder carving a trail down a pseudo-3D ski slope between pine trees, with a Y2K heads-up display showing a countdown at 53 seconds and a full rider health bar, beside a Windows-style sidebar holding the join QR code." width="100%"></a>
+[Repository](https://github.com/zainkashifcs/knowledge-empire) &nbsp; &nbsp; [Open the lecturer tool](https://knowledge-empire.vercel.app)
+
+<a href="https://github.com/zainkashifcs/snowday"><img src="assets/card-snow.png" alt="Snow Day on the host screen: a snowboarder carving a trail down a pseudo-3D ski slope between pine trees, with a Y2K heads-up display showing a countdown at 41 seconds, three hits from eight throws and rider health at 70 of 100, beside a Windows-style sidebar holding the join QR code, the board connection panel and one player online." width="100%"></a>
 
 ### Snow Day
 
@@ -65,7 +71,7 @@ game rules, which are pure functions with no screen or network code.
 
 [Repository](https://github.com/zainkashifcs/snowday)
 
-<a href="https://github.com/zainkashifcs/Capital-For-EveryOne"><img src="assets/card-cfe.png" alt="Capital For EveryOne on desktop: a credit card dashboard showing a current balance of 1,069.89 pounds, a bill due Friday 13 November, a duplicate-charge notice, a month-to-date spending summary and a daily spending chart, with the Dial assistant in the sidebar." width="100%"></a>
+<a href="https://github.com/zainkashifcs/Capital-For-EveryOne"><img src="assets/card-cfe.png" alt="Two panels. Left: the Capital For EveryOne dashboard showing a current balance of 1,069.89 pounds, a bill of 486.20 pounds due Friday 13 November, and a duplicate-charge notice, with the sidebar listing Home, Spending, Pay, Spend Pause, Goals, Learning Lab, Display and voice, Make it yours and About you. Right: the Dial assistant panel offering suggested questions and a tap-to-speak button." width="100%"></a>
 
 ### Capital For EveryOne
 
@@ -81,7 +87,7 @@ Built at WHACK 2026 in a team of four.
 
 `Next.js` `TypeScript` `React` `Tailwind CSS` `Vitest`
 
-[Repository](https://github.com/zainkashifcs/Capital-For-EveryOne) &nbsp; &nbsp; [Open the prototype](https://capital-for-every-one.vercel.app)
+[Repository](https://github.com/zainkashifcs/Capital-For-EveryOne)
 
 <a href="https://github.com/zainkashifcs/five-nights-at-marshall-wace"><img src="assets/card-fnmw.png" alt="Five Nights at Marshall Wace: an alien console glowing against red fog, three example phrases in a procedurally drawn script with their meanings beneath, and word tiles along the bottom for building the answer." width="100%"></a>
 
@@ -109,23 +115,24 @@ clock. One file per problem.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hdr-lab-dark.jpg"><img src="assets/hdr-lab-light.jpg" alt="Laboratory" width="100%"></picture>
 
-Three smaller things worth reading on their own.
+Smaller pieces worth reading on their own.
 
 [**zainkashifcs.github.io**](https://zainkashifcs.github.io/) is a static portfolio site, written and
 deployed by hand.
 
-Inside Fourth Stump, the **Cricsheet scraper and calibrator** are the ingestion and parameter-fitting
-pipeline that turns public ball-by-ball match data into the per-venue numbers the engine samples from.
+The Cricsheet [**scraper**](https://github.com/zainkashifcs/fourth-stump/tree/main/scraper) and
+[**calibrator**](https://github.com/zainkashifcs/fourth-stump/tree/main/calibrator) turn public
+ball-by-ball match data into the per-venue numbers the Fourth Stump engine samples from.
 
-Inside Snow Day, the **balance board firmware** detects whether an ADXL345 or an MPU-6050 is plugged
-in, derives tilt from gravity, smooths it, and streams it over USB. A knob on an Arduino Mega stands
-in when the board is not there.
+The [**balance board firmware**](https://github.com/zainkashifcs/snowday/tree/main/firmware) detects
+whether an ADXL345 or an MPU-6050 is plugged in, derives tilt from gravity, smooths it, and streams it
+over USB. A knob on an Arduino Mega stands in when the board is not there.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/div-dark.jpg"><img src="assets/div-light.jpg" alt="" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hdr-stack-dark.jpg"><img src="assets/hdr-stack-light.jpg" alt="Technical Stack" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.png"><img src="assets/stack-light.png" alt="Technology logos in a row: C++, Python, TypeScript, React, Next.js, Node.js, Tailwind CSS, Unity, Three.js, WebAssembly, Vite and Git." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.jpg"><img src="assets/stack-light.jpg" alt="Technology logos in a row: C++, Python, TypeScript, React, Next.js, Node.js, Tailwind CSS, Unity, Three.js, WebAssembly, Vite and Git." width="100%"></picture>
 
 | | |
 | --- | --- |
