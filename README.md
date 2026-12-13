@@ -1,93 +1,148 @@
-<div align="center">
+<img src="assets/hero.webp" alt="Ink-wash landscape in motion: two figures on a rocky headland above a wide estuary, mist drifting across the far hills, with the name Zain Kashif set across the lower left." width="100%">
 
-# Hey, I'm Zain 👋
+First-year Computer Science at the University of Nottingham. I build simulation engines, games and
+tools, mostly in C++ and TypeScript.
 
-**First-year Computer Science student at the University of Nottingham**<br>
-I like AI and ML, fast algorithms, and building weird things at hackathons.
+[Portfolio](https://zainkashifcs.github.io/) &nbsp; &nbsp; [LinkedIn](https://www.linkedin.com/in/zain-kashif-uk/)
 
-[![Website](https://img.shields.io/badge/zainkashifcs.github.io-0d1117?style=for-the-badge&logo=githubpages&logoColor=white)](https://zainkashifcs.github.io)
-[![Codeforces grind](https://img.shields.io/badge/Codeforces-road_to_1800-1f8acb?style=for-the-badge&logo=codeforces&logoColor=white)](https://github.com/zainkashifcs/comp-program-grind)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hdr-eng-dark.jpg"><img src="assets/hdr-eng-light.jpg" alt="Independent Engineering" width="100%"></picture>
 
-</div>
+<a href="https://zainkashifcs.github.io/fourth-stump/viz/"><img src="assets/fourth-boot.webp" alt="The Fourth Stump viewer starting up: a boot log reports the C++20 Monte Carlo data at 200,000 draws per state, the Markov table, the Blender rigs and the three calibrated venues, then wipes to Lord's, the WACA and Newlands side by side, each with a batter at the crease and an expected-value panel giving runs and dismissal probability for leaving and for playing the delivery." width="100%"></a>
 
----
+### Fourth Stump
 
-## 🏆 Hackathon projects
+A fast bowler lands the ball just outside off stump, in the fourth-stump corridor. Should the batter
+leave it or play it? The repository treats that as an expected-value decision, runs scored against the
+cost of a wicket, and simulates it with a deterministic, zero-allocation C++20 Monte Carlo engine.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+The engine is calibrated on Cricsheet ball-by-ball data for Lord's, the WACA and Newlands, parallelised
+with OpenMP, tested with Catch2, bound to Python through pybind11, and compiled to WebAssembly with
+Emscripten so the browser runs the same code as the command line. The viewer draws each delivery in
+Three.js over a ground built in Blender.
 
-### ❄ [Snow Day](https://github.com/zainkashifcs/snowday)
-<sub>**HackNotts 26** · theme: the early 2000s</sub>
+`C++20` `OpenMP` `Catch2` `pybind11` `Emscripten` `WebAssembly` `Three.js` `Python`
 
-One person rides a real balance board down a ski slope. Everyone else scans a QR code and flicks their phone to throw snowballs at them. No app, no install, and it looks like it was made on Windows XP in 2003.
+[Repository](https://github.com/zainkashifcs/fourth-stump) &nbsp; &nbsp; [Run the engine](https://zainkashifcs.github.io/fourth-stump/viz/)
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/div-dark.jpg"><img src="assets/div-light.jpg" alt="" width="100%"></picture>
 
-</td>
-<td width="50%" valign="top">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hdr-hack-dark.jpg"><img src="assets/hdr-hack-light.jpg" alt="Hackathons" width="100%"></picture>
 
-### 👁 [Five Nights at Marshall Wace](https://github.com/zainkashifcs/five-nights-at-marshall-wace)
-<sub>**Marshall Wace hackathon** · language-learning horror</sub>
+<a href="https://github.com/zainkashifcs/knowledge-empire"><img src="assets/card-ke.png" alt="Two panels. Left: a Blender render of the Unity client's art kit, showing the camp, village and town hall settlement tiers with a wooden bridge, stone bridge and crop field, each labelled with its model name. Right: the lecturer tool in a browser, showing one module's syllabus as a hex map with the Interfaces hex open and six fogged hexes below it." width="100%"></a>
 
-Stranded on a blood-sea planet, you crack real Earth languages hidden in an alien script to restart your ship, while something in the fog learns how you think.
+### Knowledge Empire
 
-![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/em-win-dark.png"><img src="assets/em-win-light.png" width="32" height="32" alt="First place emblem"></picture> <strong>Track winner, HackSheffield 11</strong></p>
 
-</td>
-</tr>
-<tr>
-<td colspan="2" align="center">
-<img src="https://raw.githubusercontent.com/zainkashifcs/five-nights-at-marshall-wace/main/docs/media/title.gif" alt="Five Nights at Marshall Wace title screen" width="600">
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+A Unity 6 game in which students clear hexes on a fog-of-war map of one module's syllabus by answering
+questions with the Wi-Fi off. Settlements upgrade from camp to village to town hall as a region is
+surveyed. The world is built from 25 low-poly models made for the project in Blender, each under 400
+triangles with a 32 or 64 pixel texture and modelled for a camera that looks down on them at 38
+degrees.
 
-### 💳 [Capital For EveryOne](https://github.com/zainkashifcs/Capital-For-EveryOne)
-<sub>**WHACK 2026** · Capital One "Make Credit Accessible" challenge</sub>
+The questions come from a Next.js lecturer tool that runs beside the game. Gemini proposes them. Code
+throws out any whose source quote is missing from the lecture PDF, and any that a second model,
+answering blind, gets different from the key. A named lecturer then approves, edits or rejects every
+survivor before a student ever sees it.
 
-An accessible credit card app with a Simple and a Detailed view, plus **Dial**, a voice and text assistant that answers account questions and adapts the UI. The AI only words the answers: every figure comes from tested code.
+Built at HackSheffield 11 on 28 and 29 November 2026. The game and the lecturer tool share one
+campaign file.
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq_Llama_3.3-F55036?style=flat-square)
+`Unity 6` `C#` `Blender` `Next.js 16` `TypeScript` `Gemini` `ElevenLabs` `Zod` `Vitest`
 
-</td>
-<td width="50%" valign="top">
+[Repository](https://github.com/zainkashifcs/knowledge-empire) &nbsp; &nbsp; [Open the lecturer tool](https://knowledge-empire.vercel.app)
 
-### 🧠 [Competitive programming grind](https://github.com/zainkashifcs/comp-program-grind)
-<sub>**Ongoing** · road to 1800 on Codeforces</sub>
+<a href="https://github.com/zainkashifcs/snowday"><img src="assets/card-snow.png" alt="Snow Day on the host screen: a snowboarder carving a trail down a pseudo-3D ski slope between pine trees, with a Y2K heads-up display showing a countdown at 41 seconds, three hits from eight throws and rider health at 70 of 100, beside a Windows-style sidebar holding the join QR code, the board connection panel and one player online." width="100%"></a>
 
-One C++ file per problem, with notes on the idea, edge cases and complexity. A GitHub Action turns the commit history into the activity log on [my site](https://zainkashifcs.github.io).
+### Snow Day
 
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Jekyll](https://img.shields.io/badge/Jekyll-CC0000?style=flat-square&logo=jekyll&logoColor=white)
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/em-thr-dark.png"><img src="assets/em-thr-light.png" width="32" height="32" alt="Third place emblem"></picture> <strong>Third place, HackNotts 26</strong></p>
 
-</td>
-</tr>
-</table>
+One person stands on a real balance board and leans to dodge down a ski slope on the big screen.
+Everyone else scans a QR code and flicks their phone to throw snowballs at them. The board is an ESP32
+with an ADXL345 accelerometer that works out tilt from gravity and sends a steering value over USB
+fifty times a second. The phones aim from where they were pointing a quarter of a second before the
+flick, because the flick itself swings the phone and would ruin the aim.
 
----
+Built at HackNotts 26 with Himank Karam, on the theme of the early 2000s. Sixty-five tests cover the
+game rules, which are pure functions with no screen or network code.
 
-## 🛠 Tools I use
+`TypeScript` `Vite` `Node` `Socket.IO` `Web Serial` `Canvas 2D` `Arduino` `Vitest`
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+[Repository](https://github.com/zainkashifcs/snowday)
 
-<div align="center">
-<sub>Currently: grinding Codeforces and looking for the next hackathon ⚡</sub>
-</div>
+<a href="https://github.com/zainkashifcs/Capital-For-EveryOne"><img src="assets/card-cfe.png" alt="Two panels. Left: the Capital For EveryOne dashboard showing a current balance of 1,069.89 pounds, a bill of 486.20 pounds due Friday 13 November, and a duplicate-charge notice, with the sidebar listing Home, Spending, Pay, Spend Pause, Goals, Learning Lab, Display and voice, Make it yours and About you. Right: the Dial assistant panel offering suggested questions and a tap-to-speak button." width="100%"></a>
+
+### Capital For EveryOne
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/em-run-dark.png"><img src="assets/em-run-light.png" width="32" height="32" alt="Runner-up emblem"></picture> <strong>Runner-up, Capital One &quot;Make Credit Accessible&quot; challenge</strong></p>
+
+A credit card app with one account and two views. Simple shows the few things that matter in plain
+words. Detailed shows transactions, categories, statements and payments. Dial, the assistant in the
+corner, answers questions by text or voice and reshapes the app when you tell it what you need. Every
+figure comes from tested, deterministic code: the model reads requests and words the answers, and
+never does the arithmetic.
+
+Built at WHACK 2026 in a team of four.
+
+`Next.js` `TypeScript` `React` `Tailwind CSS` `Vitest`
+
+[Repository](https://github.com/zainkashifcs/Capital-For-EveryOne)
+
+<a href="https://github.com/zainkashifcs/five-nights-at-marshall-wace"><img src="assets/card-fnmw.png" alt="Five Nights at Marshall Wace: an alien console glowing against red fog, three example phrases in a procedurally drawn script with their meanings beneath, and word tiles along the bottom for building the answer." width="100%"></a>
+
+### Five Nights at Marshall Wace
+
+A language-learning horror game. Three alien consoles each speak a real Earth language written in a
+procedurally drawn script. You get two or three example phrases with their meanings, work out the
+grammar yourself, and build the answer from word tiles. Get it right and the glyphs decode into the
+real script in front of you. Get it wrong and the glass cracks and the beast lunges.
+
+A team entry, built at a hackathon.
+
+[Repository](https://github.com/zainkashifcs/five-nights-at-marshall-wace)
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/div-dark.jpg"><img src="assets/div-light.jpg" alt="" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hdr-alg-dark.jpg"><img src="assets/hdr-alg-light.jpg" alt="Algorithms" width="100%"></picture>
+
+Graphs, dynamic programming, number theory and computational geometry, written in C++ against the
+clock. One file per problem.
+
+[comp-program-grind](https://github.com/zainkashifcs/comp-program-grind)
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/div-dark.jpg"><img src="assets/div-light.jpg" alt="" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hdr-lab-dark.jpg"><img src="assets/hdr-lab-light.jpg" alt="Laboratory" width="100%"></picture>
+
+Smaller pieces worth reading on their own.
+
+[**zainkashifcs.github.io**](https://zainkashifcs.github.io/) is a static portfolio site, written and
+deployed by hand.
+
+The Cricsheet [**scraper**](https://github.com/zainkashifcs/fourth-stump/tree/main/scraper) and
+[**calibrator**](https://github.com/zainkashifcs/fourth-stump/tree/main/calibrator) turn public
+ball-by-ball match data into the per-venue numbers the Fourth Stump engine samples from.
+
+The [**balance board firmware**](https://github.com/zainkashifcs/snowday/tree/main/firmware) detects
+whether an ADXL345 or an MPU-6050 is plugged in, derives tilt from gravity, smooths it, and streams it
+over USB. A knob on an Arduino Mega stands in when the board is not there.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/div-dark.jpg"><img src="assets/div-light.jpg" alt="" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hdr-stack-dark.jpg"><img src="assets/hdr-stack-light.jpg" alt="Technical Stack" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.jpg"><img src="assets/stack-light.jpg" alt="Technology logos in a row: C++, Python, TypeScript, React, Next.js, Node.js, Tailwind CSS, Unity, Three.js, WebAssembly, Vite and Git." width="100%"></picture>
+
+| | |
+| --- | --- |
+| Languages | C++20, Python, TypeScript, JavaScript, C# |
+| Systems | OpenMP, Emscripten and WebAssembly, pybind11, Web Serial, Arduino |
+| Web | Next.js, React, Node, Tailwind CSS, Vite, Socket.IO, Three.js, Canvas 2D |
+| Tools | Unity 6, Blender, Git, GitHub Actions, uv, Catch2, Vitest, pytest, Zod |
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/div-dark.jpg"><img src="assets/div-light.jpg" alt="" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hdr-connect-dark.jpg"><img src="assets/hdr-connect-light.jpg" alt="Connect" width="100%"></picture>
+
+[Portfolio](https://zainkashifcs.github.io/) &nbsp; &nbsp; [LinkedIn](https://www.linkedin.com/in/zain-kashif-uk/)
