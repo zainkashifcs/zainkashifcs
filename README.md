@@ -1,6 +1,7 @@
 <img src="assets/hero.webp" alt="Ink-wash landscape in motion: two figures on a rocky headland above a wide estuary, mist drifting across the far hills, with the name Zain Kashif set across the lower left." width="100%">
 
 Engineering deterministic C++20 simulation engines, mathematical verification systems, and high-performance tooling.
+
 [Portfolio](https://zainkashifcs.github.io/) &nbsp; &nbsp; [LinkedIn](https://www.linkedin.com/in/zain-kashif-uk/)
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hdr-eng-dark.jpg"><img src="assets/hdr-eng-light.jpg" alt="Independent Engineering" width="100%"></picture>
