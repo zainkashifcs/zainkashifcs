@@ -1,4 +1,4 @@
-<img src="assets/hero.webp" alt="Ink-wash landscape in motion: two figures on a rocky headland above a wide estuary, mist drifting across the far hills, with the name Zain Kashif set across the lower left." width="100%">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero.webp"><img src="assets/hero-light.webp" alt="Ink-wash landscape in motion with the name Zain Kashif set across the lower left: in dark mode two figures on a headland above a misty estuary, and in light mode two climbers entering a sunlit granite canyon beneath drifting mist and falling leaves." width="100%"></picture>
 
 Engineering deterministic C++20 simulation engines, mathematical verification systems, and high-performance tooling.
 
